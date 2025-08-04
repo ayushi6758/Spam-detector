@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Detector</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Spam Message Detector</h1>
+            <p>Check if a message is spam or legitimate</p>
+        </header>
+
+        <main>
+            <section id="check-spam-section">
+                <h2>Check a Message</h2>
+                <div class="input-container">
+                    <textarea id="message-input" placeholder="Enter a message to check..."></textarea>
+                    <button id="check-button">Check Message</button>
+                </div>
+                <div id="result" class="hidden">
+                    <h3>Result:</h3>
+                    <div id="result-content">
+                        <div id="prediction"></div>
+                        <div id="probability"></div>
+                    </div>
+                </div>
+                <div id="history">
+                    <h3>Recent Checks:</h3>
+                    <ul id="history-list"></ul>
+                </div>
+            </section>
+
+            <section id="train-model-section">
+                <h2>Train the Model</h2>
+                <div class="training-container">
+                    <div class="training-column">
+                        <h3>Add Spam Examples</h3>
+                        <textarea id="spam-examples" placeholder="Enter spam examples, one per line..."></textarea>
+                    </div>
+                    <div class="training-column">
+                        <h3>Add Ham Examples</h3>
+                        <textarea id="ham-examples" placeholder="Enter ham (non-spam) examples, one per line..."></textarea>
+                    </div>
+                </div>
+                <button id="train-button">Retrain Model</button>
+                <div id="training-status" class="hidden"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Spam Detector Project - Built with Python, FastAPI, and JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
